@@ -1,0 +1,10 @@
+{
+ "bicycle": 0.275,
+ "car": 0.275,
+ "cargo_bike": 0.3,
+ "e_scooter": 0.3,
+ "person": 0.175,
+ "traffic_light": 0.375,
+ "traffic_sign": 0.225,
+ "tram": 0.35
+}

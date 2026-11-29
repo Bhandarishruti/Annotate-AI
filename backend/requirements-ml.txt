@@ -1,0 +1,6 @@
+# Model dependencies (the app also runs without them; SAM is then reported as unavailable)
+torch>=2.5
+transformers>=4.44
+numpy
+opencv-python-headless
+scipy

@@ -1,0 +1,16 @@
+node_modules/
+dist/
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+data/*
+!data/.gitkeep
+eval/results/
+.DS_Store
+# keep small files the evaluation and the credits need
+!data/SOURCES.csv
+!data/telemetry_cutoff.txt
+# zips and local backups
+*.zip
+*.bak

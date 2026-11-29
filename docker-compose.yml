@@ -1,0 +1,14 @@
+services:
+  backend:
+    build: ./backend
+    environment:
+      DATA_DIR: /data
+      HF_HOME: /data/hf_cache
+    volumes:
+      - ./data:/data
+  frontend:
+    build: ./frontend
+    ports:
+      - "8080:80"
+    depends_on:
+      - backend
