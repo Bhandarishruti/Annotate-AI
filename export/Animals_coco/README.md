@@ -3,8 +3,8 @@
 Annotated with annotate-ai (AI-assisted image annotation, own project for the course).
 
 - Images: 146 (30 of them are hand-labeled test images; the others were labeled with AI proposals that a human reviewed)
-- Annotations: 906 boxes (COCO bbox [x, y, w, h] in pixels, polygons where SAM was used)
-- Categories: Bird (761), Horse (68), Dog (54), Cat (23)
+- Annotations: 1063 boxes (COCO bbox [x, y, w, h] in pixels, polygons where SAM was used)
+- Categories: Bird (917), Horse (69), Dog (54), Cat (23)
 - Files: `images/`, `annotations.json`, `SOURCES.csv`
 
 ## Image sources and licenses

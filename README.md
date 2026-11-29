@@ -19,7 +19,7 @@ All models are open weights from Hugging Face and run locally. No external AI se
 docker compose up --build
 ```
 
-Open <http://localhost:8080>. Data is stored in `./data` (images + SQLite + trained models).
+Open <http://localhost:8080> (port already in use? Start with `APP_PORT=8090 docker compose up --build` and open <http://localhost:8090>). Data is stored in `./data` (images + SQLite + trained models).
 The first start downloads the SAM weights (~375 MB) and, on first use of pre-labeling, OWLv2 (~600 MB) from Hugging Face into `data/hf_cache` (internet needed once).
 Docker on macOS runs the models on the **CPU**; training in Docker works but is slow (use the native mode for the Apple GPU).
 

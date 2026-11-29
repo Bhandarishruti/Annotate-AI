@@ -606,7 +606,7 @@ function Workspace({ projectId, onHome }: { projectId: number; onHome: () => voi
                 )}
                 {anns.map((a, i) => (
                   <Text key={`t${i}`} x={a.bbox[0]} y={a.bbox[1] - 14 / view.scale} text={name(a.class_id) + (a.status === "proposed" && a.score ? ` ${Math.round(a.score * 100)}%` : "")}
-                        fontSize={12 / view.scale} fill={color(a.class_id)} listening={false} />
+                        fontSize={12 / view.scale} fontStyle="600" fill={color(a.class_id)} shadowColor="#000" shadowBlur={3 / view.scale} shadowOpacity={0.95} listening={false} />
                 ))}
                 {draft && <Rect x={draft.x} y={draft.y} width={draft.w} height={draft.h}
                                 stroke={color(activeClass)} strokeWidth={sw} dash={[4 / view.scale, 4 / view.scale]} />}
