@@ -543,8 +543,12 @@ function Workspace({ projectId, onHome }: { projectId: number; onHome: () => voi
           <span className="sep" />
           <button onClick={runPrelabel} disabled={detBusy || !current}>🤖 Pre-label (P)</button>
           <label className="thr">min score
-            <input type="number" min={0.05} max={0.95} step={0.05} value={thr}
-                   onChange={(e) => setThr(Math.min(0.95, Math.max(0.05, parseFloat(e.target.value) || 0.3)))} />
+            <input type="text" inputMode="decimal" defaultValue={String(thr)} key={thr}
+                   onBlur={(e) => {
+                     const v = parseFloat(e.target.value.replace(",", "."));
+                     setThr(Math.min(0.95, Math.max(0.05, isNaN(v) ? 0.3 : v)));
+                   }}
+                   onKeyDown={(e) => { if (e.key === "Enter") (e.target as HTMLInputElement).blur(); }} />
           </label>
           <button className="secondary" onClick={acceptAll} disabled={!nProposals}>Accept all ({nProposals})</button>
           <button className="secondary" onClick={clearProposals} disabled={!nProposals}>Reject all</button>
