@@ -13,6 +13,18 @@ documents, medical images ...), your own labels per project, and AI that propose
 
 All models are open weights from Hugging Face and run locally. No external AI service or API is called.
 
+## Deliverables (public links)
+
+| what | link |
+|---|---|
+| Source code | https://github.com/Bhandarishruti/Annotate-AI |
+| Annotated dataset (Animals, COCO format with images, 269 images, 1,322 boxes) | https://github.com/Bhandarishruti/Annotate-AI/tree/main/export/Animals_coco |
+| Fine-tuned model (RT-DETR r50, Animals, mAP@0.5 0.799 on 54 hand-labeled test images) | https://huggingface.co/ShrutiBhandari/annotato-animals-rtdetr-r50 |
+| Evaluation results and scripts | `eval/` and `eval/out/` |
+| Report | `docs/` |
+
+The weights are published for reference (classes in this order: Bird, Horse, Dog, Cat; base model `PekingU/rtdetr_r50vd`). The same model can be re-created in the app with the **Train on my labels** button (about 24 minutes on an Apple M4 Pro).
+
 ## Run (one command)
 
 ```bash
